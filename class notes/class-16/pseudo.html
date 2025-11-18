@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pseudo Selectors</title>
+
+    <style>
+        body{
+            font-size: 30px;
+        }
+        a:hover{
+            text-decoration: wavy;
+            background-color:lemonchiffon;
+            font-size: 40px;
+        }
+        li:first-child{
+            color: rgb(223, 111, 126);
+        }
+        li:nth-child(2){
+            color: rgb(26, 92, 3);
+            
+
+        }
+        li:last-child{
+            color: #6c0202;
+        }
+        p::first-letter{
+            color: rgb(10, 141, 97);
+            font-size: 45px;
+        }
+    </style>
+</head>
+<body>
+    <h1>pseudo Selectors</h1>
+    <p>noramal p tag to check</p>
+
+    <a href="#">its hover</a>
+
+    <ul>
+        <li>hi</li>
+        <li>hola</li>  
+        <li>happy</li>
+    </ul>
+
+    <p>last para to check</p>
+    
+</body>
+</html>

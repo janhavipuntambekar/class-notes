@@ -1,0 +1,30 @@
+body{
+    background-color: lightcoral;
+}
+
+h1 {
+    text-align: center;
+}
+
+p {
+    color: green;
+    text-align: center;
+}
+.box{
+    width: 400px;
+    height: 600px;
+    border: 5px dotted black;
+    background-color:crimson;
+    margin: auto;
+    text-align: center;
+    border-radius: 4%;
+}
+.list{
+    margin-left: 130px;
+    text-align: left;
+}
+.img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}

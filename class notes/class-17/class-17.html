@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rotate</title>
+    <style>
+        body{
+            margin: 0;
+            box-sizing: border-box;
+            height: 100vh;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+
+        .box{
+            height: 200px;
+            width: 200px;
+            /* transition-property: transform; */
+            transition-duration: 2s;
+        }
+
+        .one{
+            background-color: lightblue;
+            /* transform: rotateX(45deg); */
+        }
+
+        .two{
+            background-color: lightcoral;
+            /* transform: rotateY(45deg); */
+        }
+
+        .three{
+            background-color: lightgoldenrodyellow;
+            /* transform: rotateZ(45deg); */
+        }
+
+        .one:hover{
+            transform: rotateX(45deg);
+            background-color: rgb(10, 158, 207);
+        }
+
+        .two:hover{
+            transform: rotateY(45deg);
+            background-color: rgb(235, 83, 171);
+        }
+
+        .three:hover{
+            transform: rotateZ(45deg);
+            background-color: rgb(255, 213, 0);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box one"></div>
+    <div class="box two"></div>
+    <div class="box three"></div>
+    
+</body>
+</html>

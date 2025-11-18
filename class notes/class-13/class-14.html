@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex</title>
+    <style>
+        .flex-container{
+            display:flex;
+            flex-direction: row;
+            border: 5px solid black;
+            justify-content: space-between;
+            align-items:flex-start;
+            height: 150px;
+            flex-wrap: wrap;
+        }
+
+        .flex-item{
+            flex-basis: 200px;
+        }
+
+        /* .item4{
+            align-self: center;
+            order: 1;
+        } */
+    </style>
+</head>
+<body>
+    <h1>Flexbox Playground</h1>
+
+    <div class="flex-container">
+
+        <div class="flex-item item1" style="background-color: lightcoral;">I am div block</div>
+        <div class="flex-item item2" style="background-color:lightblue;">Item 2</div>
+        <div class="flex-item item3" style="background-color:lightgreen;">Item 3</div>
+        <div class="flex-item item4" style="background-color:lightpink;">I am paragraph 4</div>
+        <div class="flex-item item5" style="background-color:lightseagreen;">I am paragraph 5</div>
+        <div class="flex-item item6" style="background-color:blueviolet;">Item 6</div>
+        <div class="flex-item item7" style="background-color:crimson;">Item 7</div>
+        <div class="flex-item item8" style="background-color:chartreuse;">Item 8</div>
+        <div class="flex-item item9" style="background-color:lightskyblue;">Item 9</div>
+    </div>
+    
+
+
+</body>
+</html>
